@@ -1,1 +1,1 @@
-# Welcome to the *anubia-wiki* wiki!
+Welcome to the *anubia-wiki* wiki!
