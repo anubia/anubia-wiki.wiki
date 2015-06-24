@@ -43,3 +43,9 @@ ssh-add  -t 31536000 ~/.ssh/id_rsa
 ```
 In this example, timespan is set for 1 year = (365 days/year * 24h/day * 3600s/h) = 31536000s
 
+### List SSH keys added
+
+This will list SSH keys authentications currently added in this session:
+```bash
+ssh-add -l
+```
