@@ -1,4 +1,6 @@
-To add
+For official documentation on Qweb reports see here: https://www.odoo.com/documentation/8.0/reference/reports.html
+
+But there are some undocumented "details" you should know:
 
 If you define your own CSS styles in a CSS file and you want it to be effective in your customized Qweb reports, you need to add it to both `report.layout` and `report.layout`
 
