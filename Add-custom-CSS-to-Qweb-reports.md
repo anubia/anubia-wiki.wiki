@@ -1,3 +1,6 @@
+**Previous note:** Take a look at https://github.com/anubia/anubia-wiki/wiki/wkhtmltopdf
+
+
 For official documentation on Qweb reports see here: https://www.odoo.com/documentation/8.0/reference/reports.html
 
 But there are some undocumented "details" you should know:
