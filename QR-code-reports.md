@@ -4,7 +4,11 @@ I tried to print a QR-code in the reports but I got this error
 
 Ant the solution is:
 
-`cd /usr/lib/python2.7/dist-packages/reportlab/fonts`
+`cd /usr/lib/python2.7/dist-packages/reportlab/`
+
+`mkdir fonts`
+
+`cd fonts`
 
 `wget http://www.reportlab.com/ftp/fonts/pfbfer.zip`
 
