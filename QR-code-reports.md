@@ -1,4 +1,5 @@
 I tried to print a QR-code in the reports but I got this error
+
 `ERROR: Can't setFont(Times-Roman) missing the T1 files?`
 
 Ant the solution is:
