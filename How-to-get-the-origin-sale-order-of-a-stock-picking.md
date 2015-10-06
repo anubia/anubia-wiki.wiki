@@ -3,3 +3,4 @@ Each `stock.picking` object has a `One2many` field, `move_lines`, pointing to `s
 However, if `sale_stock` module is installed, then both models are connected by `sale_id`, a `function` field non-stored in the database.
 
 Note: the module `stock_picking_invoice_link` generates a new field in `stock.picking`, `invoice_id`, which relates this model to `account.invoice`, one the invoice is validated.
+***
